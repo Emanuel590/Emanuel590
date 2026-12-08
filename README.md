@@ -10,13 +10,13 @@
 
 ---
 
-## 🧑‍💻 Sobre mí
+## Sobre mí
 
-- 🎓 Ingeniero en Sistemas, estudiando un **máster en desarrollo de software e IA**.
-- ⚛️ Me especializo en **frontends con React + TypeScript** con arquitectura modular (*screaming architecture*).
-- 🔗 Del lado del backend trabajo con **Laravel**, **.NET** y **Node.js**, con SQL Server, MySQL y MongoDB.
-- 🤖 Me gusta integrar **IA** en productos reales: chatbots, asistentes de voz y automatización con LLMs.
-- 🌱 Ahora mismo: una plataforma para una organización comunitaria (TCU) y mi propio asistente de voz con IA.
+- Ingeniero en Sistemas, estudiando un **máster en desarrollo de software e IA**.
+- Me especializo en **frontends con React + TypeScript** con arquitectura modular (*screaming architecture*).
+- Del lado del backend trabajo con **Laravel**, **.NET** y **Node.js**, con SQL Server, MySQL y MongoDB.
+- Me gusta integrar **IA** en productos reales: chatbots, asistentes de voz y automatización con LLMs.
+- Ahora mismo: una plataforma para una organización comunitaria (TCU) y mi propio asistente de voz con IA.
 
 ## 🛠️ Tecnologías
 
