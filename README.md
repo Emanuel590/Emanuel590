@@ -2,7 +2,7 @@
 
 # Hola, soy Emanuel Pérez 
 
-### Ingeniero en Sistemas · Desarrollador Full-Stack (React) · Máster en Software e Inteligencia Artificial
+### Ingeniero en Sistemas  · Máster en Software e Inteligencia Artificial
 
 📍 Costa Rica 🇨🇷
 
