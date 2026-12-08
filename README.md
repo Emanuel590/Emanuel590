@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hola, soy Emanuel Pérez 👋
+# Hola, soy Emanuel Pérez 
 
 ### Ingeniero en Sistemas · Desarrollador Full-Stack (React) · Máster en Software e Inteligencia Artificial
 
